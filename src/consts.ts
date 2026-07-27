@@ -1,8 +1,8 @@
 // 站点基础信息：用于 Header、SEO、RSS、sitemap 与页脚。
-export const SITE_TITLE = "LogFlow Theme";
-export const SITE_DESCRIPTION = "A compact Astro theme for writing and publishing.";
-export const SITE_URL = "https://example.com";
-export const COPYRIGHT_NAME = "LogFlow Theme";
+export const SITE_TITLE = "chrands' blog";
+export const SITE_DESCRIPTION = "chrands的个人博客";
+export const SITE_URL = "https://www.chrands.cn";
+export const COPYRIGHT_NAME = "chrands' blog";
 
 // 静态页面标题与概述：同时用于页面标题区域和 SEO description。
 export const PAGE_COPY = {
@@ -43,14 +43,14 @@ export const NAV_LINKS = [
   { href: "/", label: "首页" },
   { href: "/blog", label: "文章" },
   { href: "/friends", label: "友链" },
-  { href: "/about", label: "关于" },
+  { href: "/about", label: "关于我" },
 ] as const;
 
 // 页脚社交链接；icon 对应 SocialIcon 内置图标键名。
 export const SOCIAL_LINKS = [
   {
     label: "GitHub",
-    href: "https://github.com/kevynf/logflow-theme",
+    href: "https://github.com/chrands",
     icon: "social/github",
   },
 ] as const;
@@ -61,8 +61,8 @@ export const HOME = {
     src: "/favicon.svg",
     alt: "LogFlow Theme avatar",
   },
-  motto: "Build in public.",
-  description: "一个窄版、紧凑的 Astro 博客主题。",
+  motto: "I am chrands.",
+  description: "一个ai学习者。",
   recentPostsLimit: 6,
 } as const;
 
@@ -71,7 +71,7 @@ export const GH_CONTRIBUTE = {
   title: "GitHub 活跃度",
   description: "最近一年的开源贡献记录",
   username: "kevynf",
-  profileUrl: "https://github.com/kevynf",
+  profileUrl: "https://github.com/chrands",
   errorMessage: "GitHub 贡献图暂时不可用。",
 } as const;
 
