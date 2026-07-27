@@ -2,7 +2,7 @@
 export const SITE_TITLE = "chrands' blog";
 export const SITE_DESCRIPTION = "chrands的个人博客";
 export const SITE_URL = "https://www.chrands.cn";
-export const COPYRIGHT_NAME = "chrands' blog";
+export const COPYRIGHT_NAME = "chrands";
 
 // 静态页面标题与概述：同时用于页面标题区域和 SEO description。
 export const PAGE_COPY = {
